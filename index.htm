@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+</head>
+<body>
+    <header id="header">
+        <div id="logo">
+            <span id="logo-icon"></span>
+            <div>
+                <h1>Scholar</h1>
+                <p>AI Study Assistant</p>
+            </div>
+        </div>
+        <p id="hint">Press Ctrl + Enter to Chat with Scholar</p>
+    </header>
+    <!-- MAIN CONTENT AREA -->
+<main id="container">
+
+  <!-- MODE SELECTOR -->
+  <div id="mode-section">
+    <p class="label">CHOOSE YOUR MODE</p>
+
+    <div id="mode-buttons">
+
+      <button class="mode-btn active" 
+              data-mode="explain" 
+              data-color="#f59e0b"
+              data-icon="📖"
+              data-placeholder="e.g. Explain photosynthesis">
+        <i style="color: white b ;" class="fa-solid fa-book"></i> Explain Topic
+      </button>
+
+      <button class="mode-btn" 
+              data-mode="quiz" 
+              data-color="#34d399"
+              data-icon="🧪"
+              data-placeholder="e.g. World War II">
+        🧪 Generate Quiz
+      </button>
+
+      <button class="mode-btn" 
+              data-mode="summarize" 
+              data-color="#60a5fa"
+              data-icon="📝"
+              data-placeholder="Paste your notes here...">
+        📝 Summarize Notes
+      </button>
+
+      <button class="mode-btn" 
+              data-mode="solve" 
+              data-color="#f472b6"
+              data-icon="🔢"
+              data-placeholder="e.g. Solve 2x + 5 = 13">
+        🔢 Step-by-Step Solver
+      </button>
+
+      <button class="mode-btn" 
+              data-mode="eli5" 
+              data-color="#a78bfa"
+              data-icon="💡"
+              data-placeholder="e.g. How does gravity work?">
+        💡 ELI5 Mode
+      </button>
+
+    </div>
+  </div>
+  <!-- INPUT AREA -->
+  <div id="input-section">
+    <p class="label">YOUR QUESTION</p>
+
+    <div id="input-box">
+
+      <!-- Top bar shows current mode -->
+      <div id="input-header">
+        <span id="current-icon">📖</span>
+        <span id="current-mode">EXPLAIN TOPIC</span>
+      </div>
+
+      <!-- Where user types -->
+      <textarea 
+        id="user-input" 
+        placeholder="e.g. Explain photosynthesis"
+        rows="5">
+      </textarea>
+
+      <!-- Bottom bar -->
+      <div id="input-footer">
+        <span id="char-count">0 chars</span>
+        <button id="ask-btn">Ask Scholar ✦</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- RESPONSE AREA (hidden until AI replies) -->
+  <div id="response-section" style="display:none;">
+    <p class="label">SCHOLAR'S ANSWER</p>
+
+    <div id="response-box">
+      <div id="response-header">
+        <span id="response-icon">📖</span>
+        <span>Answer</span>
+        <span id="loading-dots" style="display:none;">⏳ Thinking...</span>
+      </div>
+
+      <!-- AI answer appears here -->
+      <div id="response-text"></div>
+    </div>
+
+  </div>
+
+</main> <!-- closing the <main> tag -->
+
+    <script src="script.js"></script>
+</body>
+</html>
